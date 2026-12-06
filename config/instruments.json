@@ -1,0 +1,7 @@
+{
+  "pencil": { "contact": "sampled", "grain": 0.8, "tiltBias": 0.7 },
+  "crayon": { "contact": "sampled", "grain": 0.55, "tiltBias": 0.5 },
+  "marker": { "contact": "procedural", "grain": 0.25, "tiltBias": 0.35 },
+  "ballpoint": { "contact": "sampled", "grain": 0.45, "tiltBias": 0.4 },
+  "fountain": { "contact": "procedural", "grain": 0.3, "tiltBias": 0.65 }
+}

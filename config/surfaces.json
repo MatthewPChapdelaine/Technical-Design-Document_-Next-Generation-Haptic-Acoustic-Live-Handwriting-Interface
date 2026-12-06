@@ -1,0 +1,6 @@
+{
+  "smooth": { "tooth": 0.1, "damping": 0.75, "roughness": 0.15 },
+  "copy": { "tooth": 0.35, "damping": 0.55, "roughness": 0.35 },
+  "tooth": { "tooth": 0.7, "damping": 0.4, "roughness": 0.65 },
+  "rough": { "tooth": 0.95, "damping": 0.25, "roughness": 0.9 }
+}

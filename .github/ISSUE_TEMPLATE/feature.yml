@@ -1,0 +1,23 @@
+name: Feature Request
+description: Propose a feature for the handwriting interface
+labels: ["enhancement"]
+body:
+  - type: textarea
+    attributes:
+      label: Feature
+      description: Describe the desired behavior and affected subsystem.
+    validations:
+      required: true
+  - type: dropdown
+    attributes:
+      label: Subsystem
+      options:
+        - Stroke engine
+        - Acoustic engine
+        - Recognition
+        - Editor adapter
+        - Stylus hardware
+        - Firmware
+        - Manufacturing
+    validations:
+      required: true

@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/hali/stroke.schema.json",
+  "title": "Vector Stroke",
+  "type": "object",
+  "required": ["id", "instrument", "color", "width", "points", "createdAt"],
+  "properties": {
+    "id": { "type": "string" },
+    "instrument": {
+      "enum": ["pencil", "crayon", "marker", "ballpoint", "fountain"]
+    },
+    "color": { "type": "string" },
+    "width": { "type": "number", "minimum": 0 },
+    "createdAt": { "type": "number" },
+    "endedAt": { "type": "number" },
+    "points": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["x", "y", "pressure", "tiltX", "tiltY", "timestamp", "pointerId"],
+        "properties": {
+          "x": { "type": "number" },
+          "y": { "type": "number" },
+          "pressure": { "type": "number", "minimum": 0, "maximum": 1 },
+          "tiltX": { "type": "number", "minimum": -1, "maximum": 1 },
+          "tiltY": { "type": "number", "minimum": -1, "maximum": 1 },
+          "timestamp": { "type": "number", "minimum": 0 },
+          "pointerId": { "type": "integer" }
+        }
+      }
+    }
+  }
+}

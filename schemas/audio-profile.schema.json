@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/hali/audio-profile.schema.json",
+  "title": "Acoustic Profile",
+  "type": "object",
+  "required": ["instrument", "substrate", "baseGain"],
+  "properties": {
+    "instrument": {
+      "enum": ["pencil", "crayon", "marker", "ballpoint", "fountain"]
+    },
+    "substrate": {
+      "enum": ["smooth", "copy", "tooth", "rough"]
+    },
+    "baseGain": { "type": "number", "minimum": 0, "maximum": 1 }
+  }
+}

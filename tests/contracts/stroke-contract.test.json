@@ -1,0 +1,25 @@
+{
+  "name": "basic stroke",
+  "instrument": "pencil",
+  "width": 2,
+  "points": [
+    {
+      "x": 10,
+      "y": 20,
+      "pressure": 0.25,
+      "tiltX": 0,
+      "tiltY": 0.2,
+      "timestamp": 100,
+      "pointerId": 1
+    },
+    {
+      "x": 11,
+      "y": 21,
+      "pressure": 0.5,
+      "tiltX": 0.1,
+      "tiltY": 0.3,
+      "timestamp": 108,
+      "pointerId": 1
+    }
+  ]
+}

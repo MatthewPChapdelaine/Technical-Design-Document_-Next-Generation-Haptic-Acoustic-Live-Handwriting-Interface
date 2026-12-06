@@ -1,0 +1,16 @@
+name: Latency Regression
+description: Report an end-to-end latency or jitter regression
+labels: ["latency", "bug"]
+body:
+  - type: textarea
+    attributes:
+      label: Measurements
+      description: Include platform, refresh rate, percentile latency, and jitter.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Reproduction
+      description: List capture settings and reproduction steps.
+    validations:
+      required: true
